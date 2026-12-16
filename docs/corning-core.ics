@@ -9,33 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Death Cafe at 360
-DTSTART:20261214T230000Z
-DTEND:20261215T003000Z
-DTSTAMP:20261215T063319Z
-UID:2173c6b9c6d81dd24805558068f29b2be0e27ebb@corning-events
-SEQUENCE:0
-CATEGORIES:Community,Other
-DESCRIPTION:Event by 360Aurora\n360 E. 14th St\nElmira Heights\, NY\nPubli
- c\nJoin us for a Death Café\, a global movement that encourages open and 
- honest dialogue about death. In a safe and supportive environment\, we'll 
- engage in group discussions to explore our own mortality\, gain a deeper u
- nderstanding of life\, and discover how to make the most of our finite tim
- e.\nCOME TALK ABOUT DEATH! Why? Because it will remind you to fully live.
- \nThis is a free event\, but donations are graciously accepted. RSVP OR JU
- ST SHOW UP! DeathCafeElmira@gmail.com\n\nSource: FLXcalendar - https://cal
- endar.time.ly/o9b0uzpj/event/78534139/20261214180000
-GEO:42.130257;-76.817629
-LOCATION:360Aurora\, 360 East 14th Street\, Elmira Heights\, New York\, 14
- 903\, United States
-STATUS:CONFIRMED
-URL:https://calendar.time.ly/o9b0uzpj/event/78534139/20261214180000
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Group Run with Southern Tier Running Club
 DTSTART:20261215T220000Z
 DTEND:20261215T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:43c070d198b0e02085e1155814858d0b57284a0c@corning-events
 SEQUENCE:0
 CATEGORIES:Running,Community,New to the Area
@@ -51,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Living Out Loud: Home for the Holidays?
 DTSTART:20261215T230000Z
 DTEND:20261216T003000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:21b6c0cca530d74a9e800decc8a8554941f1e1b2@corning-events
 SEQUENCE:1
 CATEGORIES:LGBTQ+,Community
@@ -71,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:Rock-Pop Music Trivia/Bingo!
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:39bf667f6973824b90c3eeb3c358e06189e0ec92@corning-events
 SEQUENCE:0
 CATEGORIES:Competitions,Music
@@ -90,7 +67,7 @@ BEGIN:VEVENT
 SUMMARY:The Witch's Stitches Annual Holiday Movie Night Fundraiser
 DTSTART:20261215T233000Z
 DTEND:20261216T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:74025d7a9d9f9624f8e59676c6ec8d75f7013a7d@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Film,Causes
@@ -117,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Crystal Chords Holiday Chorus
 DTSTART:20261215T234500Z
 DTEND:20261216T020000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:238f79304234c532cb1b10d593139c99993b346d@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Music,Performing Arts,Volunteering
@@ -133,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:Team Trivia Night- Special Holiday Edition!
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:2d972da9d1c97b5bbdd77ba02b9538eb79370f2c@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Food,Competitions,Games
@@ -150,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:I Want a Hippopotamus for Christmas
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:a65c4b54033d8405c107da550ba83dd22a10af7f@corning-events
 SEQUENCE:0
 DESCRIPTION:I Want a Hippopotamus for Christmas\nWednesdayDecember 16\, 20
@@ -170,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:BraVESTimo! Dementia and Community Chorus
 DTSTART:20261216T183000Z
 DTEND:20261216T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:14acb1e507642a138765897e45666cb4e8846a9e@corning-events
 SEQUENCE:0
 CATEGORIES:Music,Causes,Community
@@ -202,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:Skeet\, 5-Stand\, Wobble at Painted Post Field & Stream Club
 DTSTART:20261216T220000Z
 DTEND:20261217T000000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:85e9941bf5e8990add1e583e0a6ea57cf1ffd728@corning-events
 SEQUENCE:0
 CATEGORIES:Sports
@@ -216,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Bingo Bash
 DTSTART:20261216T233000Z
 DTEND:20261217T013000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:7452e6b700b8b7973e0c79fc124ea1550009a11c@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Games,Competitions
@@ -237,7 +214,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20261217T150000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:3603584d7b7b95d3f82d4f8438eeda08b39945cc@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -259,7 +236,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Party & Lights Run!
 DTSTART:20261217T230000Z
 DTEND:20261218T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:161149a404fc4f9b5a79a44f46f0f16f499b3dcd@corning-events
 SEQUENCE:0
 CATEGORIES:Running,Holidays
@@ -279,7 +256,7 @@ SUMMARY:New Heights Dance Theater presents THE NUTCRACKER IN MOTION: Land
  of the Sweets Dessert Party
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:f3220ad1b3a91e33bc5341ab40cbf9ad567862dd@corning-events
 SEQUENCE:2
 CATEGORIES:Family Fun,Performing Arts,Holidays
@@ -305,7 +282,7 @@ BEGIN:VEVENT
 SUMMARY:Bafpakn- Music & Toy Drive @ Tub Town Brewing in Bath
 DTSTART:20261218T130000Z
 DTEND:20261218T140000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:5fa403389ba49eef41e227b1fe7c8e11258f2184@corning-events
 SEQUENCE:1
 CATEGORIES:Causes,Music,Food
@@ -327,7 +304,7 @@ BEGIN:VEVENT
 SUMMARY:Business Before Hours at PRC of the Valleys
 DTSTART:20261218T133000Z
 DTEND:20261218T150000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:6ff79cbd37f1f297cfb279b89d43015aa4fb8ecc@corning-events
 SEQUENCE:0
 DESCRIPTION:SEO Description:\nAttend Business Before Hours at the PRC of t
@@ -346,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:Indoor Park Rangers - Arnot Mall
 DTSTART:20261218T150000Z
 DTEND:20261218T160000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:8806922241e63cb691b24dc6c437e777d0965bfd@corning-events
 SEQUENCE:0
 CATEGORIES:Family Fun,Nature,Education
@@ -368,7 +345,7 @@ SUMMARY:Friday Matinee Movie - "The Big Sleep" at Southeast Steuben County
   Library
 DTSTART:20261218T190000Z
 DTEND:20261219T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:640d66816fafcd9654b6910a29f49c510882b0d4@corning-events
 SEQUENCE:0
 CATEGORIES:Film
@@ -389,7 +366,7 @@ BEGIN:VEVENT
 SUMMARY:Friday See & Sketch
 DTSTART:20261218T190000Z
 DTEND:20261218T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:e8b2dc31a6833932d8134fbd5d8d2f6ab10e9994@corning-events
 SEQUENCE:0
 DESCRIPTION:Corning Museum of Glass | See & Sketch | Gallery tour\n\nSourc
@@ -403,7 +380,7 @@ BEGIN:VEVENT
 SUMMARY:Movie Afternoon: The Muppet Christmas Carol
 DTSTART:20261218T194500Z
 DTEND:20261218T213000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:64717c44a7f75fe980427dc44f0eb78906169295@corning-events
 SEQUENCE:0
 CATEGORIES:Family Fun,Film,Holidays
@@ -420,7 +397,7 @@ BEGIN:VEVENT
 SUMMARY:Friday Movie for Kids
 DTSTART:20261218T200000Z
 DTEND:20261218T220000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:dc74bce113bf450a61f70d4fab73005ee9d1c8b9@corning-events
 SEQUENCE:0
 CATEGORIES:Family Fun,Film
@@ -438,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Bafpakn- Music & Toy Drive @ Tub Town Brewing in Bath
 DTSTART:20261218T210000Z
 DTEND:20261219T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:1117d310b037848231af438dc16761811ddc535a@corning-events
 SEQUENCE:0
 CATEGORIES:Causes,Music,Food
@@ -460,7 +437,7 @@ BEGIN:VEVENT
 SUMMARY:Pictures with Santa in his crystal house!
 DTSTART:20261218T210000Z
 DTEND:20261219T000000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:d317e9a88de9165dd3aa0b525f23aee4cef0b8fe@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Family Fun
@@ -487,7 +464,7 @@ BEGIN:VEVENT
 SUMMARY:Heavy Light - Award-Winning 360 Dome Experience
 DTSTART:20261218T223000Z
 DTEND:20261218T233000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:9384b4fcf5db6bece84f6e2a7d560634b733be69@corning-events
 SEQUENCE:0
 CATEGORIES:Film
@@ -514,7 +491,7 @@ BEGIN:VEVENT
 SUMMARY:Meg Williams LIVE @ Grist Iron Brewing
 DTSTART:20261218T230000Z
 DTEND:20261219T020000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:78655d87909f82d121ca265b6d74b5220d8705da@corning-events
 SEQUENCE:0
 CATEGORIES:Music,Beer
@@ -533,7 +510,7 @@ BEGIN:VEVENT
 SUMMARY:Cheat for Charity: Commander
 DTSTART:20261218T230000Z
 DTEND:20261219T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:fb61594cdc753ef68dbd86a3c75b9e3f1c80a011@corning-events
 SEQUENCE:0
 CATEGORIES:Games,Causes
@@ -556,10 +533,33 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78533160/20261218180000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Steele Teen After Hours Party w/ Spot
+DTSTART:20261218T233000Z
+DTEND:20261219T045959Z
+DTSTAMP:20261216T041729Z
+UID:2f8105c4d2ebfb1b35bdfd1eef91aa0f0016318d@corning-events
+SEQUENCE:0
+CATEGORIES:Teen,Holidays,Film
+DESCRIPTION:Happy Teen Tuesday! Calling all teens: Bring your friends\, (7
+ th-12th graders) for a fun evening of creating diamond art ornaments\, dec
+ orating (and eating) sugar cookies\, watching a holiday movie\, and celebr
+ ating the holidays with your friends thanks to the SPOT recreation program
+  and Teen Services at Steele Library! Please note\, the library is open on
+ ly for this teen after-hours event\, the library itself will not be open. 
+ See Events Calendar to register. #ccldteens #ccldteenspace #SteeleLibraryT
+ eenSpace\n\nSource: FLXcalendar - https://calendar.time.ly/o9b0uzpj/event/
+ 78540834/20261218183000
+GEO:42.129614;-76.821234
+LOCATION:Steele Memorial Library\, 266 East 14th Street\, Elmira\, New Yor
+ k\, 14903\, United States
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540834/20261218183000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Magic: The Gathering - Friday Night Draft @ The Game Shoppe
 DTSTART:20261218T233000Z
 DTEND:20261219T023000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:8f34def2ad6d03909b2378ea568329ece58764a5@corning-events
 SEQUENCE:0
 CATEGORIES:Games
@@ -583,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:Heavy Light - Award-Winning 360 Dome Experience
 DTSTART:20261218T234500Z
 DTEND:20261219T004500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:0d89cd39f0d568c873ff4f6262e40d649c4b2472@corning-events
 SEQUENCE:0
 CATEGORIES:Film
@@ -610,7 +610,7 @@ BEGIN:VEVENT
 SUMMARY:Backbeat Rewind @ B's Cafe' & Bar\, llc
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:7136e139a538ce673ec805e431696b99ab2ee5a7@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -625,7 +625,7 @@ BEGIN:VEVENT
 SUMMARY:An Evening of Hanukkah\, Solstice & Christmas Music
 DTSTART:20261219T000000Z
 DTEND:20261219T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:a37cd4f618ddf679afed1161c8579afadd672d6c@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Music,Causes
@@ -655,7 +655,7 @@ BEGIN:VEVENT
 SUMMARY:New Heights Dance Theater presents THE NUTCRACKER IN MOTION
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:dae59f0e8d6e321fc073fe1d453e2b83543df643@corning-events
 SEQUENCE:2
 CATEGORIES:Family Fun,Holidays,Performing Arts,Dancing,Music
@@ -681,7 +681,7 @@ BEGIN:VEVENT
 SUMMARY:Claudia Hoyser LIVE @ JaMS
 DTSTART:20261219T000000Z
 DTEND:20261219T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:e30ac3e497fdbe3278767bd6732958fba7abfefd@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -696,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:Heavy Light - Award-Winning 360 Dome Experience
 DTSTART:20261219T010000Z
 DTEND:20261219T020000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:5c4b46551341a90e26025b4c3bedbcd76f1f2e36@corning-events
 SEQUENCE:0
 CATEGORIES:Film
@@ -723,7 +723,7 @@ BEGIN:VEVENT
 SUMMARY:Full Moon Ride with Elmira Community Cycle
 DTSTART:20261219T020000Z
 DTEND:20261219T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:3abad03611b2cc2d67818aa291e838395dae91b7@corning-events
 SEQUENCE:0
 CATEGORIES:Bikes,Community,Connection
@@ -739,7 +739,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Craft Fair @ the Mall!
 DTSTART:20261219T150000Z
 DTEND:20261219T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:699f5cde50b0d9c979389bd7dfb289cf2ae54467@corning-events
 SEQUENCE:1
 CATEGORIES:Holidays,Crafts,Causes
@@ -764,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:Let It Snow- Digital Dome Show
 DTSTART:20261219T160000Z
 DTEND:20261219T163500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:1473736f241617b2c2903a440c3cb15dadf44bba@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Film
@@ -787,7 +787,7 @@ BEGIN:VEVENT
 SUMMARY:Slow Down for the Solstice
 DTSTART:20261219T160000Z
 DTEND:20261219T170000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:9cd6a2f7e9d33a0a23240587374fb4ed53e03786@corning-events
 SEQUENCE:0
 CATEGORIES:Nature,Education,Family Fun
@@ -814,7 +814,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Movie Fundraiser Event!
 DTSTART:20261219T163000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:963adab386b8c7aff50a226d7df755922dc646e7@corning-events
 SEQUENCE:0
 CATEGORIES:Film,Causes,Holidays,Family Fun
@@ -837,7 +837,7 @@ BEGIN:VEVENT
 SUMMARY:Arctic: Our Last Great Wildness- Digital Dome Show
 DTSTART:20261219T170000Z
 DTEND:20261219T174500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:af63f12dc107f3ad10b716383889fdfea4575afb@corning-events
 SEQUENCE:0
 CATEGORIES:Film,Nature
@@ -866,7 +866,7 @@ BEGIN:VEVENT
 SUMMARY:Pictures with Santa in his crystal house!
 DTSTART:20261219T170000Z
 DTEND:20261219T220000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:b163b2972131ea24131ee656cc15985bca2b8df9@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Family Fun
@@ -893,7 +893,7 @@ BEGIN:VEVENT
 SUMMARY:Meet Santa at HoneyBeeMade!
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:bcbf13ca1824de13a87774028b1eb6e1a27212bb@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Family Fun
@@ -914,7 +914,7 @@ BEGIN:VEVENT
 SUMMARY:Let It Snow- Digital Dome Show
 DTSTART:20261219T180000Z
 DTEND:20261219T183500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:1bb497e46487b41f5a049407180bb9320d8a4ca5@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Film
@@ -937,7 +937,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at the Brewery
 DTSTART:20261219T180000Z
 DTEND:20261219T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:c2847de16cd3af783d86891df343dfbd740c74c5@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Music,Beer,Food
@@ -963,7 +963,7 @@ BEGIN:VEVENT
 SUMMARY:Arctic: Our Last Great Wildness- Digital Dome Show
 DTSTART:20261219T190000Z
 DTEND:20261219T194500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:e1b1fac240038d42d7d020bda8bd73f6ce865c49@corning-events
 SEQUENCE:0
 CATEGORIES:Film,Nature
@@ -992,7 +992,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Variety Show
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:fefd0e06394abd248eb43fb79dcefbb6d5ae7b24@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Performing Arts,Causes
@@ -1013,7 +1013,7 @@ BEGIN:VEVENT
 SUMMARY:Can't Count Trio LIVE @ the Radisson
 DTSTART:20261219T220000Z
 DTEND:20261220T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:2ff9f1fc586bc4218ebe4e0289c9a20d0b49cf0f@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -1031,7 +1031,7 @@ BEGIN:VEVENT
 SUMMARY:Cisco PL and the Soul Benders LIVE @ Grist Iron Brewing Company
 DTSTART:20261219T220000Z
 DTEND:20261220T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:84f813f6b9198ef42e97919cd09f090ebaf03fad@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Music
@@ -1049,7 +1049,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas PJ Party @ Thee Chatterbox
 DTSTART:20261219T220000Z
 DTEND:20261220T020000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:cf5059d2a70c652f6a725902602ebd6371d58cd8@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Competitions,Other
@@ -1066,7 +1066,7 @@ BEGIN:VEVENT
 SUMMARY:Gladius LI - Fight Night @ Mud Creek Bison Ranch
 DTSTART:20261219T223000Z
 DTEND:20261220T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:8d81de0096e962ebc498348e6e286b3fe49233cb@corning-events
 SEQUENCE:0
 CATEGORIES:Sports
@@ -1085,7 +1085,7 @@ BEGIN:VEVENT
 SUMMARY:Elmira Aviators & the FRPCV Book Drive & Book Give Away!
 DTSTART:20261220T000000Z
 DTEND:20261220T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:46e41733b85f79161684e1627bdbd01d319b28ab@corning-events
 SEQUENCE:0
 CATEGORIES:Sports,Holidays,Causes,Literature
@@ -1115,7 +1115,7 @@ BEGIN:VEVENT
 SUMMARY:Blitzen at Brick: A Madcat Christmas Character Costume Party
 DTSTART:20261220T020000Z
 DTEND:20261220T045900Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:019699be37b4e45fa6898008725e87a4a1f5f721@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Games,Competitions,Dancing,Music
@@ -1144,7 +1144,7 @@ BEGIN:VEVENT
 SUMMARY:The Rock On Project rocks Jake's Saloon!
 DTSTART:20261220T020000Z
 DTEND:20261220T045900Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:c52b65688a99039405bde50333e271a44f83f90c@corning-events
 SEQUENCE:0
 CATEGORIES:Music,Beer
@@ -1162,7 +1162,7 @@ BEGIN:VEVENT
 SUMMARY:Breakfast with the Grinch @ Carey's
 DTSTART:20261220T130000Z
 DTEND:20261220T153000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:90da6e8409c98c2e0711bc8fb4a05761a64b7557@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Food
@@ -1180,7 +1180,7 @@ BEGIN:VEVENT
 SUMMARY:Chamberlain Acres Farmers Market in Elmira
 DTSTART:20261220T153000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:821bd6e9f2ca6d5cf428583d17a1085a9a18fc62@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Family Fun,New to the Area
@@ -1202,7 +1202,7 @@ BEGIN:VEVENT
 SUMMARY:Pictures with Santa in his crystal house!
 DTSTART:20261220T170000Z
 DTEND:20261220T220000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:1acc495366e84ea5028284856e499d8c8d2db3b4@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Family Fun
@@ -1229,7 +1229,7 @@ BEGIN:VEVENT
 SUMMARY:UIrban Sketchers Corning Holiday Meetup
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:0b555fd0f65fcd03658e7efd4351a3b5b927d4a7@corning-events
 SEQUENCE:0
 CATEGORIES:Art,Community
@@ -1255,7 +1255,7 @@ BEGIN:VEVENT
 SUMMARY:Sunday Trivia @ Grist Iron Brewing
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:29a9d91a0a3e7ca9dffbd5a53eac43a071ab87d0@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Competitions,Games
@@ -1278,7 +1278,7 @@ BEGIN:VEVENT
 SUMMARY:Urban Sketchers Corning Holiday Meetup & Celebration
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:847b97f811e91736e8dd6d056f15277debe32d18@corning-events
 SEQUENCE:0
 CATEGORIES:Art,Community,Connection,Family Fun,Holidays,New to the Area
@@ -1306,7 +1306,7 @@ BEGIN:VEVENT
 SUMMARY:A Very Merry Ladies Night- Pajama Party @ the Legacy Room
 DTSTART:20261220T210000Z
 DTEND:20261221T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:5d85ed08de075521bb5c8e03268729b77f9094d2@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Community,Games
@@ -1330,7 +1330,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20261221T150000Z
 DTEND:20261221T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:06bf48295b2a6f859e05f28071eb128428f70724@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -1352,7 +1352,7 @@ BEGIN:VEVENT
 SUMMARY:Kids Christmas Party at Ma's Cheesy Dreams
 DTSTART:20261221T210000Z
 DTEND:20261221T233000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:1621a81d910a7ded8bfb3bf4b5b6ab4c11c8924b@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Family Fun,Music
@@ -1375,7 +1375,7 @@ BEGIN:VEVENT
 SUMMARY:Twin Tiers Community Orchestra Winter Concert
 DTSTART:20261222T000000Z
 DTEND:20261222T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:e3f9d3cfbc5982f2e3ac8805745013b37304c353@corning-events
 SEQUENCE:0
 CATEGORIES:Music,Holidays
@@ -1394,7 +1394,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Party @ Nonnie Hood Parent Resource Center
 DTSTART:20261222T153000Z
 DTEND:20261223T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:da0f026bb7571921586deaae86ebf4b0cc132850@corning-events
 SEQUENCE:0
 CATEGORIES:Family Fun,Holidays,Crafts
@@ -1410,7 +1410,7 @@ BEGIN:VEVENT
 SUMMARY:Group Run with Southern Tier Running Club
 DTSTART:20261222T220000Z
 DTEND:20261222T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:63eee7f06a171d1527870f11dd47d10c7e0b13e8@corning-events
 SEQUENCE:0
 CATEGORIES:Running,Community,New to the Area
@@ -1426,7 +1426,7 @@ BEGIN:VEVENT
 SUMMARY:Rock-Pop Music Trivia/Bingo!
 DTSTART:20261222T230000Z
 DTEND:20261223T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:aacb360f3c00d2660365545daa2f427172acbdbc@corning-events
 SEQUENCE:0
 CATEGORIES:Competitions,Music
@@ -1445,7 +1445,7 @@ BEGIN:VEVENT
 SUMMARY:BraVESTimo! Dementia and Community Chorus
 DTSTART:20261223T183000Z
 DTEND:20261223T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:1dc9c2b9205a4d8c5f6d6250efbfe086e47c4756@corning-events
 SEQUENCE:0
 CATEGORIES:Music,Causes,Community
@@ -1477,7 +1477,7 @@ BEGIN:VEVENT
 SUMMARY:Skeet\, 5-Stand\, Wobble at Painted Post Field & Stream Club
 DTSTART:20261223T220000Z
 DTEND:20261224T000000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:7475131222e9ac4367e1f988c04c50aae197c8f9@corning-events
 SEQUENCE:0
 CATEGORIES:Sports
@@ -1491,7 +1491,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20261224T150000Z
 DTEND:20261224T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:a9bb0e48154cf0822b6c8b54af33c878d62fd356@corning-events
 SEQUENCE:1
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -1513,7 +1513,7 @@ BEGIN:VEVENT
 SUMMARY:Pictures with Santa in his crystal house!
 DTSTART:20261224T170000Z
 DTEND:20261224T220000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:b3991920d1bb47d3e38f2a034af841f6e14432a4@corning-events
 SEQUENCE:0
 CATEGORIES:Holidays,Family Fun
@@ -1540,7 +1540,7 @@ BEGIN:VEVENT
 SUMMARY:Friday See & Sketch
 DTSTART:20261225T190000Z
 DTEND:20261225T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:83325af9f3a43fa6cdbae3321a69cce216c4bd87@corning-events
 SEQUENCE:0
 DESCRIPTION:Corning Museum of Glass | See & Sketch | Gallery tour\n\nSourc
@@ -1554,7 +1554,7 @@ BEGIN:VEVENT
 SUMMARY:Magic: The Gathering - Friday Night Draft @ The Game Shoppe
 DTSTART:20261225T233000Z
 DTEND:20261226T023000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:cfc064cf320d7024d94a2e3b9bfaa0bace6b7932@corning-events
 SEQUENCE:0
 CATEGORIES:Games
@@ -1578,7 +1578,7 @@ BEGIN:VEVENT
 SUMMARY:Unparallel Band LIVE @ Slammin' Jammin' BBQ
 DTSTART:20261226T020000Z
 DTEND:20261226T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:ce436e5bd84bbdbf26623d88b72806ae8eea4557@corning-events
 SEQUENCE:1
 CATEGORIES:Music,Food
@@ -1595,7 +1595,7 @@ BEGIN:VEVENT
 SUMMARY:Josh Ketchum LIVE @ Grist Iron
 DTSTART:20261226T220000Z
 DTEND:20261227T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:31eb95eb2585440a04b5225f938f525e86229041@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -1613,7 +1613,7 @@ BEGIN:VEVENT
 SUMMARY:Tremane Harer Acoustic LIVE @ B's Cafe & Bar\, LLC
 DTSTART:20261227T000000Z
 DTEND:20261227T030000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:20f12bc130015a6274f4dd362f36f296734afec0@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -1626,10 +1626,33 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78533199/20261226190000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FLEX Wrestling- Boxing Day Brawl @ Mud Creek Bison Ranch
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+DTSTAMP:20261216T041729Z
+UID:9242a217b92bd5b3bde64c9a88e5a3bd4fc361db@corning-events
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:Event by Mud Creek Bison Ranch\n6116 Robie Rd\, Savona\, NY\nP
+ ublic\nFLEX Wrestling returns to the Mud Creek Bison Ranch!\nClose out the
+  year with FLEX Wrestling’s Boxing Day Brawl on December 26 at Mud Creek
+  Bison Ranch!\nThe FLEX Wrestling Tag Team Champions\, The Good Brothers\,
+  are in the house\, alongside the debuting Richard Holliday\, Vaughn Verti
+ go\, Bull James\, and CJ Gallows. One night\, one ring\, and an action-pac
+ ked way to end 2026 with a bang!\nGet your tickets now at\nhttps://www.eve
+ ntbrite.com/o/113591516321?aff=ebdsshcopyurl\n\nSource: FLXcalendar - http
+ s://calendar.time.ly/o9b0uzpj/event/78540647/20261226190000
+GEO:42.296831;-77.21426
+LOCATION:Mud Creek Bison Ranch\, 6116 Robie Road\, Savona\, New York\, 148
+ 79\, United States
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540647/20261226190000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Spiritual Recharge: Tea & Meditation
 DTSTART:20261227T200000Z
 DTEND:20261227T210000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:58b0ebe368d6daf8c93ed1875fcad9c123f9bb6e@corning-events
 SEQUENCE:0
 CATEGORIES:Health,Connection
@@ -1657,7 +1680,7 @@ BEGIN:VEVENT
 SUMMARY:Pixie Moss Meadows Winter Wonderland
 DTSTART:20261228T140000Z
 DTEND:20261230T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:26eb1d14e24a28f368dd747cc5e6ed53f69e45da@corning-events
 SEQUENCE:1
 CATEGORIES:Holidays,Crafts,Nature
@@ -1717,7 +1740,7 @@ BEGIN:VEVENT
 SUMMARY:Group Run with Southern Tier Running Club
 DTSTART:20261229T220000Z
 DTEND:20261229T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:55fa0b792ea163f62d5a4223fca2f4ade2a0db0b@corning-events
 SEQUENCE:0
 CATEGORIES:Running,Community,New to the Area
@@ -1733,7 +1756,7 @@ BEGIN:VEVENT
 SUMMARY:Rock-Pop Music Trivia/Bingo!
 DTSTART:20261229T230000Z
 DTEND:20261230T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:f1479802cfe483c6b0c7260040ede0549a9da6b5@corning-events
 SEQUENCE:0
 CATEGORIES:Competitions,Music
@@ -1752,7 +1775,7 @@ BEGIN:VEVENT
 SUMMARY:BraVESTimo! Dementia and Community Chorus
 DTSTART:20261230T183000Z
 DTEND:20261230T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:ed2dc4107274e6a55a25df0cbd35c9c76c0f1b9c@corning-events
 SEQUENCE:0
 CATEGORIES:Music,Causes,Community
@@ -1784,7 +1807,7 @@ BEGIN:VEVENT
 SUMMARY:Skeet\, 5-Stand\, Wobble at Painted Post Field & Stream Club
 DTSTART:20261230T220000Z
 DTEND:20261231T000000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:39ab84ac9958306676f4a76efa6641e162fafdd2@corning-events
 SEQUENCE:0
 CATEGORIES:Sports
@@ -1798,7 +1821,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20261231T150000Z
 DTEND:20261231T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:774819bde51b8a508b9d09eecda23417f199763b@corning-events
 SEQUENCE:1
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -1820,7 +1843,7 @@ BEGIN:VEVENT
 SUMMARY:Old Farts New Years Eve Party w/ DJ Ace
 DTSTART:20261231T230000Z
 DTEND:20270101T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:c98bcddaadaad7a2d0348d791164daba767d0daf@corning-events
 SEQUENCE:0
 CATEGORIES:Music,Beer
@@ -1836,7 +1859,7 @@ BEGIN:VEVENT
 SUMMARY:Next Stop Comedy @ 360Aurora
 DTSTART:20270101T000000Z
 DTEND:20270101T030000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:791a7936deea45a22785e72198fa0fd1d71a50ea@corning-events
 SEQUENCE:0
 CATEGORIES:Comedy,Performing Arts
@@ -1855,10 +1878,29 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78416455/20260807190000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bendher LIVE New Year's Eve @ Mud Creek Bison Ranch
+DTSTART:20270101T023000Z
+DTEND:20270101T053000Z
+DTSTAMP:20261216T041729Z
+UID:72e51c30ba5e53d8b81a4c0df6434f81d9146444@corning-events
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Event by Bendher\nMud Creek Bison Ranch\nDuration: 3 hr\nPubli
+ c\nBendher will be appearing at Mud Creek Bison Ranch on December 31st. Th
+ e show starts at 9:30. We will be updating the details as soon as we can.
+ \n\nSource: FLXcalendar - https://calendar.time.ly/o9b0uzpj/event/78540691
+ /20261231213000
+GEO:42.296831;-77.21426
+LOCATION:Mud Creek Bison Ranch\, 6116 Robie Road\, Savona\, New York\, 148
+ 79\, United States
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540691/20261231213000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sunday Trivia @ Grist Iron Brewing
 DTSTART:20270103T180000Z
 DTEND:20270103T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:a98df335da0481dd121b6a07828616cbeaa889af@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Competitions,Games
@@ -1878,9 +1920,60 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78515437/20261122130000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Studio Instructor Presentations | Jordana Korsen\, Cédric Ginart
+ \, Karina Guévin\, Dorie Guthrie\, Heather Hartle & Casey Van Loon
+DTSTART:20270106T003000Z
+DTEND:20270106T023000Z
+DTSTAMP:20261216T041729Z
+UID:18b0eb316a049be5d977fdad02d8e25fac22c390@corning-events
+SEQUENCE:0
+CATEGORIES:Glass,Art
+DESCRIPTION:January 5\, 2027 7:30 pm⁠–⁠9:30 pm\nStudio Theater\nAtte
+ nd free\, informal lectures by world-renowned Studio instructors. Hear ins
+ tructors speak about their work in unstructured and highly informative ses
+ sions in The Studio Theater on Tuesday nights throughout winter class sess
+ ions.\nThis week features Jordana Korsen\, Cédric Ginart\, Karina Guévin
+ \, Dorie Guthrie\, Heather Hartle & Casey Van Loon.\n\nSource: FLXcalendar
+  - https://calendar.time.ly/o9b0uzpj/event/78540844/20270105193000
+GEO:42.1498;77.0542
+LOCATION:Corning Museum of Glass\, One Museum Way\, Corning\, NY\, 14830
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540844/20270105193000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AUDITIONS: The Creative Response to the Potential of Light
+DTSTART:20270106T233000Z
+DTEND:20270107T013000Z
+DTSTAMP:20261216T041729Z
+UID:98a5a713b4f55a8ac27f2aa9276c20cbd372c0a8@corning-events
+SEQUENCE:0
+CATEGORIES:Performing Arts,Other
+DESCRIPTION:Event by Elmira Little Theatre\n1000 Laurel St\, Elmira\, NY\n
+ Duration: 2 hr\nPublic\nAUDITION ANNOUNCEMENT!\nThe Creative Response to t
+ he Potential of Light\nA New Play Written & Directed by Meghan O’Toole\n
+ Help bring the voices of the past and present to life in this original\, i
+ mmersive theatrical experience. Blending historical figures with contempor
+ ary characters\, this thought-provoking production explores women's reprod
+ uctive rights\, personal experiences\, and the power of storytelling.\nAUD
+ ITION DATES & TIMES:\nWednesday\, January 6th | 6:30–8:30 PM\nFriday\, J
+ anuary 8th | 6:30–8:30 PM\nSaturday\, January 9th | 10:00 AM–Noon\nCAL
+ LBACKS:\nSaturday\, January 9th | 12:30–2:00 PM\nAudition Location: Elmi
+ ra Little Theatre Building\nWHAT TO PREPARE:\nAuditions will consist of co
+ ld readings from the script. No preparation is needed in advance!\nPlease 
+ scan the QR code to fill out the audition form.\nPERFORMANCE DATES:\nMarch
+  26–28 & April 2–4\, 2027\nClemens Center – Elmira\, NY\nWhether you
+ 're a familiar face on the ELT stage or auditioning for the first time\, w
+ e encourage you to come out. Help bring an original work to life and tell 
+ a story that extends beyond the stage.\nWe look forward to seeing you at a
+ uditions!\n\nSource: FLXcalendar - https://calendar.time.ly/o9b0uzpj/event
+ /78540861/20270106183000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540861/20270106183000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Glass Snow Family
 DTSTART:20270107T050000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:9c5c093cfb52a5b64b882d88b66ebc2082655429@corning-events
 SEQUENCE:0
 DESCRIPTION:Glass Snow Family\n\nSource: Corning Area Chamber of Commerce 
@@ -1894,7 +1987,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270107T150000Z
 DTEND:20270107T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:3b9deaca8a96c46c08411ac7e3f656d8f0bc244d@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -1913,10 +2006,91 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78509534/20261105100000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AUDITIONS: The Creative Response to the Potential of Light
+DTSTART:20270108T233000Z
+DTEND:20270109T013000Z
+DTSTAMP:20261216T041729Z
+UID:f7112b8c4e39ad3a9814ed05defcd3bd224cb347@corning-events
+SEQUENCE:0
+CATEGORIES:Performing Arts,Other
+DESCRIPTION:Event by Elmira Little Theatre\n1000 Laurel St\, Elmira\, NY\n
+ Duration: 2 hr\nPublic\nAUDITION ANNOUNCEMENT!\nThe Creative Response to t
+ he Potential of Light\nA New Play Written & Directed by Meghan O’Toole\n
+ Help bring the voices of the past and present to life in this original\, i
+ mmersive theatrical experience. Blending historical figures with contempor
+ ary characters\, this thought-provoking production explores women's reprod
+ uctive rights\, personal experiences\, and the power of storytelling.\nAUD
+ ITION DATES & TIMES:\nWednesday\, January 6th | 6:30–8:30 PM\nFriday\, J
+ anuary 8th | 6:30–8:30 PM\nSaturday\, January 9th | 10:00 AM–Noon\nCAL
+ LBACKS:\nSaturday\, January 9th | 12:30–2:00 PM\nAudition Location: Elmi
+ ra Little Theatre Building\nWHAT TO PREPARE:\nAuditions will consist of co
+ ld readings from the script. No preparation is needed in advance!\nPlease 
+ scan the QR code to fill out the audition form.\nPERFORMANCE DATES:\nMarch
+  26–28 & April 2–4\, 2027\nClemens Center – Elmira\, NY\nWhether you
+ 're a familiar face on the ELT stage or auditioning for the first time\, w
+ e encourage you to come out. Help bring an original work to life and tell 
+ a story that extends beyond the stage.\nWe look forward to seeing you at a
+ uditions!\n\nSource: FLXcalendar - https://calendar.time.ly/o9b0uzpj/event
+ /78540861/20270106183000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540861/20270106183000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AUDITIONS: The Creative Response to the Potential of Light
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+DTSTAMP:20261216T041729Z
+UID:bf29c84f4e1eee29dd326eca938c2f0e65a314fd@corning-events
+SEQUENCE:0
+CATEGORIES:Performing Arts,Other
+DESCRIPTION:Event by Elmira Little Theatre\n1000 Laurel St\, Elmira\, NY\n
+ Duration: 2 hr\nPublic\nAUDITION ANNOUNCEMENT!\nThe Creative Response to t
+ he Potential of Light\nA New Play Written & Directed by Meghan O’Toole\n
+ Help bring the voices of the past and present to life in this original\, i
+ mmersive theatrical experience. Blending historical figures with contempor
+ ary characters\, this thought-provoking production explores women's reprod
+ uctive rights\, personal experiences\, and the power of storytelling.\nAUD
+ ITION DATES & TIMES:\nWednesday\, January 6th | 6:30–8:30 PM\nFriday\, J
+ anuary 8th | 6:30–8:30 PM\nSaturday\, January 9th | 10:00 AM–Noon\nCAL
+ LBACKS:\nSaturday\, January 9th | 12:30–2:00 PM\nAudition Location: Elmi
+ ra Little Theatre Building\nWHAT TO PREPARE:\nAuditions will consist of co
+ ld readings from the script. No preparation is needed in advance!\nPlease 
+ scan the QR code to fill out the audition form.\nPERFORMANCE DATES:\nMarch
+  26–28 & April 2–4\, 2027\nClemens Center – Elmira\, NY\nWhether you
+ 're a familiar face on the ELT stage or auditioning for the first time\, w
+ e encourage you to come out. Help bring an original work to life and tell 
+ a story that extends beyond the stage.\nWe look forward to seeing you at a
+ uditions!\n\nSource: FLXcalendar - https://calendar.time.ly/o9b0uzpj/event
+ /78540862/20270109100000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540862/20270109100000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Studio Instructor Presentations | John Moran\, Suellen Fowler\, Hu
+ gh Salkind\, Ted Sawyer\, Chris Giordano & William Gudenrath
+DTSTART:20270113T003000Z
+DTEND:20270113T023000Z
+DTSTAMP:20261216T041729Z
+UID:4be5a16f872401bbeae329b515cd4d211a18ba3b@corning-events
+SEQUENCE:0
+CATEGORIES:Glass,Art
+DESCRIPTION:January 12\, 2027 7:30 pm⁠–⁠9:30 pm\nStudio Theater\nAtt
+ end free\, informal lectures by world-renowned Studio instructors. Hear in
+ structors speak about their work in unstructured and highly informative se
+ ssions in The Studio Theater on Tuesday nights throughout winter class ses
+ sions.\nThis week features John Moran\, Suellen Fowler\, Hugh Salkind\, Te
+ d Sawyer\, Chris Giordano & William Gudenrath\n\nSource: FLXcalendar - htt
+ ps://calendar.time.ly/o9b0uzpj/event/78540845/20270112193000
+GEO:42.1498;77.0542
+LOCATION:Corning Museum of Glass\, One Museum Way\, Corning\, NY\, 14830
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540845/20270112193000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Out to Lunch: Polar Connections from the Heroic Age of Exploration
 DTSTART:20270113T170000Z
 DTEND:20270113T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:5fbed57029ea040a15e04a79a18defcf38227605@corning-events
 SEQUENCE:0
 DESCRIPTION:Join Carol Smith\, Executive Director of the Frederick Cook So
@@ -1933,7 +2107,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270114T150000Z
 DTEND:20270114T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:276c227a934808d780dc24c8515c8074c96cd87f@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -1955,7 +2129,7 @@ BEGIN:VEVENT
 SUMMARY:Sunday Trivia @ Grist Iron Brewing
 DTSTART:20270117T180000Z
 DTEND:20270117T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:912cde01fdd22e2d54d652e9ea41005cc21b6fbd@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Competitions,Games
@@ -1975,10 +2149,59 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78515437/20261122130000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:American RevolutionL Reading & Discussion Series
+DTSTART:20270119T230000Z
+DTEND:20270120T003000Z
+DTSTAMP:20261216T041729Z
+UID:57e684fbd6787434e5ec96ed5eb09745e5eb0335@corning-events
+SEQUENCE:0
+CATEGORIES:History & Heritage,Literature
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 1 hr 30 min\nPublic\nJoin us for the third round of
+  Understanding the American Revolution with Dr. Gary Emerson! Participants
+  are asked to attend as many sessions as possible. Registration is require
+ d due to limited space.\nALL BOOKS ARE PROVIDED BY THE LIBRARY! Class mate
+ rials should be returned to the Watkins Glen Public Library at the end of 
+ the program.\nThe following events are on TUESDAYS from 6:00-7:30pm in the
+  library conference room.\nJANUARY 19 - The American Revolution: A Concise
+  History (Chapters 1 & 2)\nFEBRUARY 2 - The American Revolution: A Concise
+  History (Chapters 3-5)\nFEBRUARY 23 - Liberty's Daughters: The Revolution
+ ary Experience of American Women\, 1750-1800 (Preface\, Chapters 1-7)\nMAR
+ CH 16 - The Iroquois in the American Revolution (Entire book)\nAPRIL 6 - A
+  People's History of the American Revolution (Chapter 6\, pp. 309-379)\nMA
+ Y 4 - Taming Democracy: The People\, the Founders\, and the Troubled Endin
+ g of the American Revolution (Chapters 5-Conclusion)\nMAY 25 - The Shoemak
+ er and the Tea Party (Entire Book)\n\nSource: FLXcalendar - https://calend
+ ar.time.ly/o9b0uzpj/event/78540880/20270119180000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540880/20270119180000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Studio Instructor Presentations | James Geekie\, Christa Westbrook
+ \, Martin Kremer\, Alyssa Oxley\, Ross Delano & Sam Meketon
+DTSTART:20270120T003000Z
+DTEND:20270120T023000Z
+DTSTAMP:20261216T041729Z
+UID:75ffd647f80186a4b810e6b8f80ee6c76d0c1b08@corning-events
+SEQUENCE:0
+CATEGORIES:Glass,Art
+DESCRIPTION:January 19\, 2027 7:30 pm⁠–⁠9:30 pm\nStudio Theater\nAtt
+ end free\, informal lectures by world-renowned Studio instructors. Hear in
+ structors speak about their work in unstructured and highly informative se
+ ssions in The Studio Theater on Tuesday nights throughout winter class ses
+ sions.\nThis week features James Geekie\, Christa Westbrook\, Martin Kreme
+ r\, Alyssa Oxley\, Ross Delano & Sam Meketon.\n\nSource: FLXcalendar - htt
+ ps://calendar.time.ly/o9b0uzpj/event/78540846/20270119193000
+GEO:42.1498;77.0542
+LOCATION:Corning Museum of Glass\, One Museum Way\, Corning\, NY\, 14830
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540846/20270119193000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:I’m Dead. Now What? End-of-Life Planning Q&A Session
 DTSTART:20270120T220000Z
 DTEND:20270120T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:92b5ecf559c9c1cc81ff72ec5dacf2eaf4c5b2e1@corning-events
 SEQUENCE:0
 DESCRIPTION:I’m Dead. Now What?\nEnd-of-Life Planning Q&A Session\nWedne
@@ -2000,7 +2223,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270121T150000Z
 DTEND:20270121T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:cad976b86c9fdda603e7f882cad59295b05e0a49@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2021,7 +2244,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aggy Dune Season 19 Viewing Party\, Q&A\, Drag Show
 DTSTART:20270123T003000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:6119f1ff8bd1f7e4fca736d037368089c876f2f5@corning-events
 SEQUENCE:0
 DESCRIPTION:Aggy Dune Season 19 Viewing Party\, Q&A\, Drag Show\nin Mandev
@@ -2040,12 +2263,34 @@ URL:https://clemenscenter.org/event/aggy-dune-season-19-viewing-party-qa-d
  rag-show/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Studio Instructor Presentations | Janusz Poźniak\, Robin Hoerth\,
+  Richard Whiteley\, William Gudenrath & Tony Serviente
+DTSTART:20270127T003000Z
+DTEND:20270127T023000Z
+DTSTAMP:20261216T041729Z
+UID:3deb8b9e959f963e2914ab9cdf0c615ddc0d6f0b@corning-events
+SEQUENCE:0
+CATEGORIES:Glass,Art
+DESCRIPTION:January 26\, 2027 7:30 pm⁠–⁠9:30 pm\nStudio Theater\nAtt
+ end free\, informal lectures by world-renowned Studio instructors. Hear in
+ structors speak about their work in unstructured and highly informative se
+ ssions in The Studio Theater on Tuesday nights throughout winter class ses
+ sions.\nThis week features Janusz Poźniak\, Robin Hoerth\, Richard Whitel
+ ey\, William Gudenrath & Tony Serviente.\n\nSource: FLXcalendar - https://
+ calendar.time.ly/o9b0uzpj/event/78540849/20270126193000
+GEO:42.1498;77.0542
+LOCATION:Corning Museum of Glass\, One Museum Way\, Corning\, NY\, 14830
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540849/20270126193000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Movies in Mandeville After Dark: THE BIG LEBOWSKI
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:05d6d04faa0b3a0180fee7aa6ec1444725481e46@corning-events
-SEQUENCE:1
+SEQUENCE:2
+CATEGORIES:Film
 DESCRIPTION:Movies in Mandeville After Dark: THE BIG LEBOWSKI\nin Mandevil
  le Hall\nThursdayJanuary 28\, 2027\nParty: 6:00pmMovie: 7:00pm\nRated R\nR
  unning Time: 1 hr and 57 mins\nShare:\nTickets on sale Friday\, December 1
@@ -2057,6 +2302,9 @@ DESCRIPTION:Movies in Mandeville After Dark: THE BIG LEBOWSKI\nin Mandevil
  cking things off with The Big Lebowski\, the ...\n\nSource: Clemens Center
   - https://clemenscenter.org/event/movies-in-mandeville-after-dark-the-big
  -lebowski/
+GEO:42.08921;-76.804956
+LOCATION:Clemens Center\, 207 Clemens Center Parkway\, Elmira\, New York\,
+  14901
 STATUS:CONFIRMED
 URL:https://clemenscenter.org/event/movies-in-mandeville-after-dark-the-bi
  g-lebowski/
@@ -2065,7 +2313,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270128T150000Z
 DTEND:20270128T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:ee90c6a0c64157d2ecb3b6b8c768a7fd30a73d1f@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2086,24 +2334,50 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Student Exhibition Opening Reception: Life\, Liberty & Happiness
 DTSTART:20270128T210000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:b48bb86eb4c531a27868ab1fafd2eeaff02c7748@corning-events
-SEQUENCE:1
+SEQUENCE:2
+CATEGORIES:Art
 DESCRIPTION:Free and open to family and friends of students | No registrat
  ion required\n\nSource: The Rockwell Museum - https://rockwellmuseum.org/e
  vents/pursuit
+GEO:42.142611;-77.052893
+LOCATION:The Rockwell Museum\, 111 Cedar Street\, Corning\, New York\, 148
+ 30\, United States
 STATUS:CONFIRMED
 URL:https://rockwellmuseum.org/events/pursuit
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Movie Afternoon: Rise of the Guardians (PG)
+DTSTART:20270129T200000Z
+DTEND:20270129T220000Z
+DTSTAMP:20261216T041729Z
+UID:19a22e74fe079b9b565dd9b43e7ba31cb24f1639@corning-events
+SEQUENCE:0
+CATEGORIES:Family Fun,Film
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 2 hr\nPublic\nJanuary's Movie Afternoon is "Rise of
+  the Guardians" on Friday\, January 29th from 3-5pm.\nTO REGISTER: Call (6
+ 07) 535-2346\, email wgldirector@stls.org or send a Facebook message.\nThe
+  movie will start promptly at 3:00pm\nRun-time: 97 minutes | Open to all a
+ ges (PG)\n\nSource: FLXcalendar - https://calendar.time.ly/o9b0uzpj/event/
+ 78540874/20270129150000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540874/20270129150000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exhibition Opening Reception | Rebels with a Cause
 DTSTART:20270129T223000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:131dda93c911ab9e9936b84b0e5e79c2081b30fb@corning-events
-SEQUENCE:0
+SEQUENCE:1
+CATEGORIES:Art
 DESCRIPTION:Open to the Public | Registration required by 5 p.m. on Januar
  y 28\, 2027\n\nSource: The Rockwell Museum - https://rockwellmuseum.org/ev
  ents/exhibition-rebels
+GEO:42.142611;-77.052893
+LOCATION:The Rockwell Museum\, 111 Cedar Street\, Corning\, New York\, 148
+ 30\, United States
 STATUS:CONFIRMED
 URL:https://rockwellmuseum.org/events/exhibition-rebels
 END:VEVENT
@@ -2112,7 +2386,7 @@ SUMMARY:Movies in Mandeville: Disney's ALICE IN WONDERLAND (1951) with Mad
   Tea Party
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:3d4bbd7f234a654816483b3ac50cf32f5c91e7ed@corning-events
 SEQUENCE:1
 CATEGORIES:Family Fun
@@ -2132,10 +2406,82 @@ URL:https://clemenscenter.org/event/movies-in-mandeville-disneys-alice-in-
  wonderland-1951-with-mad-tea-party/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free "Sesame Street" Screening + Puppet Craft @ Community Arts of 
+ Elmira
+DTSTART:20270130T160000Z
+DTEND:20270130T170000Z
+DTSTAMP:20261216T041729Z
+UID:eb4b2dfe8b2d957429c117b6e0f7fde026861c66@corning-events
+SEQUENCE:0
+CATEGORIES:Family Fun,Film,Crafts
+DESCRIPTION:Event by Community Arts of Elmira\nCommunity Arts of Elmira\nD
+ uration: 1 hr\nPublic\nWSKG + Community Arts of Elmira Creative Community 
+ Partnership! Free Arts Fun for All Ages!\n"Stories Come Alive"\n"Sesame St
+ reet Screening and the Great Elephant Adventure"\nPuppet Craft to Follow\n
+ Led by WSKG Public Media Education Outreach Coordinator Artist Shannah War
+ wick\nSaturday/January 30\, 2026\n11am-Noon\nFree and Open to the Public\n
+ Limited Seating/Registration required: communityartsofelmira@gmail.com\nCo
+ me join the storytelling and craft making!\n\nSource: FLXcalendar - https:
+ //calendar.time.ly/o9b0uzpj/event/78540840/20270130110000
+GEO:42.09354;-76.804137
+LOCATION:Community Arts of Elmira\, 413 Lake Street\, Elmira\, New York\, 
+ 14901\, United States
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540840/20270130110000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Movies in Mandeville: Disney's "Alice in Wonderland" (1951) and Ma
+ d Tea Party
+DTSTART:20270130T180000Z
+DTEND:20270130T210000Z
+DTSTAMP:20261216T041729Z
+UID:ea8fe36605635f76da507e8252258e1511d5b889@corning-events
+SEQUENCE:0
+CATEGORIES:Film,Family Fun
+DESCRIPTION:Event by Clemens Center\n207 Clemens Center Pkwy\nElmira\, NY
+ \nPublic\nMovies in Mandeville: Disney’s ALICE IN WONDERLAND with Mad Te
+ a Party\nin Mandeville Hall\nSaturday\, January 30\, 2027\nTea Party: 1:00
+ pm\nMovie: 2:00pm\nRated G\nGeneral Admission Tickets: $8/person\n--------
+ ---------\nDon’t be late for a very important date! Join us at the Cleme
+ ns Center for a special afternoon of Movies in Mandeville featuring Disney
+ ’s animated classic Alice in Wonderland (1951)!\nThe afternoon begins wi
+ th a Mad Tea Party at 1:00 PM in the lobby\, featuring fun activities\, ta
+ sty treats\, snacks\, and a little Wonderland-inspired nonsense! Then\, he
+ ad into Mandeville Hall at 2:00 PM for a screening of Alice in Wonderland 
+ on the big screen.\nDressing up is encouraged! Come as your favorite Wonde
+ rland character\, wear your fanciest tea party attire\, or show off your m
+ ost wonderfully mismatched outfit!\nFollow Alice as she tumbles down the r
+ abbit hole into the curious world of Wonderland\, where she encounters unf
+ orgettable characters like the Mad Hatter\, the Cheshire Cat\, the White R
+ abbit\, and the Queen of Hearts. This beloved Disney classic is filled wit
+ h colorful characters\, memorable music\, and plenty of whimsical adventur
+ es.\nBring the whole family for an afternoon of tea\, treats\, activities
+ \, and a trip down the rabbit hole!\nThe movie will have theater quality s
+ ound and be projected onto a 16’ X 27’ screen using the Panasonic PT-V
+ Z580 projector with a resolution of 1920 X 1200 pixels\, and 6\,912\,000 p
+ ixels in total.\nSnacks and drinks will also be available for purchase.\nT
+ he movie will begin promptly at 2:00pm – we do not show movie trailers.
+ \nThis event is made possible through the generous support of Abbey & Sons
+ \, Chad Hammond Law\, Chemung Supply\, F. M. Howell & Company\, First Heri
+ tage Federal Credit Union\, Gough Holding Corp\, HEP Sales & North Main Lu
+ mber\, O’Connell Family Dental\, Piper Insurance Painted Post\, Reilly &
+  Boyce Investment Group of Wells Fargo Advisors\, Specc’s Chocolates and
+  Gifts\, The Hilliard Corp\, & Visions Federal Credit Union.\n------------
+ -----\nDates/times/prices/programs are subject to change.\nQuestions?\nCon
+ tact our Box Office:\nMonday-Friday | 11:30 am – 5:30 pm\n607-734-8191 o
+ r 800-724-0159\nboxoffice@clemenscenter.org\n\nSource: FLXcalendar - https
+ ://calendar.time.ly/o9b0uzpj/event/78540836/20270130130000
+GEO:42.08921;-76.804956
+LOCATION:Clemens Center\, 207 Clemens Center Parkway\, Elmira\, New York\,
+  14901
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540836/20270130130000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sunday Trivia @ Grist Iron Brewing
 DTSTART:20270131T180000Z
 DTEND:20270131T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:88b79316859bfd19af6c7e3f569db46b26c571cc@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Competitions,Games
@@ -2157,7 +2503,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Comedy Club
 DTSTART:20270202T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:c77b1809b938c49952ef8168649f2d5522cc8d44@corning-events
 SEQUENCE:2
 CATEGORIES:Comedy
@@ -2175,9 +2521,37 @@ STATUS:CONFIRMED
 URL:https://clemenscenter.org/event/comedy-club-21/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:American RevolutionL Reading & Discussion Series
+DTSTART:20270202T230000Z
+DTEND:20270203T003000Z
+DTSTAMP:20261216T041729Z
+UID:f2b099652d95aa11e186eedef16938715303a3f0@corning-events
+SEQUENCE:0
+CATEGORIES:History & Heritage,Literature
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 1 hr 30 min\nPublic\nJoin us for the third round of
+  Understanding the American Revolution with Dr. Gary Emerson! Participants
+  are asked to attend as many sessions as possible. Registration is require
+ d due to limited space.\nALL BOOKS ARE PROVIDED BY THE LIBRARY! Class mate
+ rials should be returned to the Watkins Glen Public Library at the end of 
+ the program.\nThe following events are on TUESDAYS from 6:00-7:30pm in the
+  library conference room.\nJANUARY 19 - The American Revolution: A Concise
+  History (Chapters 1 & 2)\nFEBRUARY 2 - The American Revolution: A Concise
+  History (Chapters 3-5)\nFEBRUARY 23 - Liberty's Daughters: The Revolution
+ ary Experience of American Women\, 1750-1800 (Preface\, Chapters 1-7)\nMAR
+ CH 16 - The Iroquois in the American Revolution (Entire book)\nAPRIL 6 - A
+  People's History of the American Revolution (Chapter 6\, pp. 309-379)\nMA
+ Y 4 - Taming Democracy: The People\, the Founders\, and the Troubled Endin
+ g of the American Revolution (Chapters 5-Conclusion)\nMAY 25 - The Shoemak
+ er and the Tea Party (Entire Book)\n\nSource: FLXcalendar - https://calend
+ ar.time.ly/o9b0uzpj/event/78540880/20270119180000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540880/20270119180000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lil Rockwell | Storytime in the Galleries
 DTSTART:20270204T150000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:9f89dc7a86c15b8c1f1f7119f9f8578657f5ee76@corning-events
 SEQUENCE:0
 DESCRIPTION:Free for caregivers and children | No registration required\n
@@ -2189,7 +2563,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270204T150000Z
 DTEND:20270204T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:d9dd48a6916c436ce3d387691011da8f2bbb1cbc@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2210,7 +2584,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gallery Talk | Rebels with a Cause
 DTSTART:20270204T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:0fdd1228a4c68a1763c59ce3656b3e85fdc2888b@corning-events
 SEQUENCE:0
 DESCRIPTION:Open to the public | Included with regular Museum admission\n
@@ -2223,7 +2597,7 @@ BEGIN:VEVENT
 SUMMARY:Heroes of the Underground Railroad
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:8da6df3828a7d0b497f430a4518db64b99895f62@corning-events
 SEQUENCE:0
 DESCRIPTION:Heroes of the Underground Railroad\nFridayFebruary 5\, 202710:
@@ -2243,7 +2617,7 @@ BEGIN:VEVENT
 SUMMARY:AMP'D | Party in the Amphitheater
 DTSTART:20270206T000000Z
 DTEND:20270206T020000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:739aca1eeffba7616e9df71f1fd4b0654dc1bf23@corning-events
 SEQUENCE:0
 CATEGORIES:Glass,Art,Music
@@ -2261,7 +2635,7 @@ BEGIN:VEVENT
 SUMMARY:Ghosts in the Museum: A Thief in the Night
 DTSTART:20270206T190000Z
 DTEND:20270206T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:fa81984ccc8092dd3d5a03262903f6b38ddc66ff@corning-events
 SEQUENCE:0
 DESCRIPTION:You’re invited to Ghosts in the Museum: A Thief in the Night
@@ -2282,7 +2656,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Simon and Garfunkel Tribute: On Bleecker Street
 DTSTART:20270207T003000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:987466f98a762b61310afa67427de9a7b5a52161@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -2303,7 +2677,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:YAMATO the Drummers of Japan World Tour 2027
 DTSTART:20270209T003000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:3ae3590ea1d5932602c79a7178ff17ea10222d86@corning-events
 SEQUENCE:1
 CATEGORIES:Music
@@ -2325,7 +2699,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Simon and Garfunkel Tribute: On Bleecker Street
 DTSTART:20270210T003000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:fccbda21ccda04757494b0bc2d3394c2f165e872@corning-events
 SEQUENCE:33
 CATEGORIES:Music
@@ -2347,7 +2721,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270211T150000Z
 DTEND:20270211T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:fa64f877e4c924490a0dc7ed4c5e3c931db9e0f1@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2369,7 +2743,7 @@ BEGIN:VEVENT
 SUMMARY:Elmira Little Theatre presents PRIDE & PREJUDICE
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:c2c0aa28c7a2bc6dd909f15114fdbf3bdd0a88a0@corning-events
 SEQUENCE:0
 CATEGORIES:Performing Arts
@@ -2391,7 +2765,7 @@ BEGIN:VEVENT
 SUMMARY:Corning-Painted Post Civic Music presents The King's Singers
 DTSTART:20270212T003000Z
 DTEND:20270212T045959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:b75490ffb9c4e867543a6e605d608c6a8371b055@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -2411,7 +2785,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Second Saturdays | Public Tour
 DTSTART:20270213T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:d84e0486d8296efdd048050febfba2813ba945ab@corning-events
 SEQUENCE:0
 DESCRIPTION:Open to the public | Included with regular Museum admission\n
@@ -2424,7 +2798,7 @@ BEGIN:VEVENT
 SUMMARY:Sunday Trivia @ Grist Iron Brewing
 DTSTART:20270214T180000Z
 DTEND:20270214T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:cf955b48618dd2cd4ae994e4228f5337b8dc74dc@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Competitions,Games
@@ -2446,7 +2820,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bluey's Big Play
 DTSTART:20270216T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:83b84c07af62c872e1d5a1434a866cadaa257a78@corning-events
 SEQUENCE:1
 CATEGORIES:Family Fun
@@ -2466,7 +2840,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Retirement Roadmap Series: Taxes in Retirement
 DTSTART:20270217T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:02b877a72379f877a6ed1786b473dbdb9308267d@corning-events
 SEQUENCE:0
 DESCRIPTION:Retirement Roadmap: Taxes in Retirement\nWednesdayFebruary 17
@@ -2488,7 +2862,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270218T150000Z
 DTEND:20270218T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:6547158c5083bca5ab08e103452d7fcbab9cbec7@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2510,7 +2884,7 @@ BEGIN:VEVENT
 SUMMARY:Elmira Little Theatre presents PRIDE & PREJUDICE
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:a1da7e290ad36e105af1b5d26c71403e174fdf63@corning-events
 SEQUENCE:0
 CATEGORIES:Performing Arts
@@ -2529,10 +2903,38 @@ URL:https://clemenscenter.org/event/elmira-little-theatre-presents-pride-p
  rejudice/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:American RevolutionL Reading & Discussion Series
+DTSTART:20270223T230000Z
+DTEND:20270224T003000Z
+DTSTAMP:20261216T041729Z
+UID:7206340b6340e32e25e548b346b99a2b52e1ef47@corning-events
+SEQUENCE:0
+CATEGORIES:History & Heritage,Literature
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 1 hr 30 min\nPublic\nJoin us for the third round of
+  Understanding the American Revolution with Dr. Gary Emerson! Participants
+  are asked to attend as many sessions as possible. Registration is require
+ d due to limited space.\nALL BOOKS ARE PROVIDED BY THE LIBRARY! Class mate
+ rials should be returned to the Watkins Glen Public Library at the end of 
+ the program.\nThe following events are on TUESDAYS from 6:00-7:30pm in the
+  library conference room.\nJANUARY 19 - The American Revolution: A Concise
+  History (Chapters 1 & 2)\nFEBRUARY 2 - The American Revolution: A Concise
+  History (Chapters 3-5)\nFEBRUARY 23 - Liberty's Daughters: The Revolution
+ ary Experience of American Women\, 1750-1800 (Preface\, Chapters 1-7)\nMAR
+ CH 16 - The Iroquois in the American Revolution (Entire book)\nAPRIL 6 - A
+  People's History of the American Revolution (Chapter 6\, pp. 309-379)\nMA
+ Y 4 - Taming Democracy: The People\, the Founders\, and the Troubled Endin
+ g of the American Revolution (Chapters 5-Conclusion)\nMAY 25 - The Shoemak
+ er and the Tea Party (Entire Book)\n\nSource: FLXcalendar - https://calend
+ ar.time.ly/o9b0uzpj/event/78540880/20270119180000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540880/20270119180000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270225T150000Z
 DTEND:20270225T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:0d07a545263dff496f272972302f679dc6f97ac2@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2553,7 +2955,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Naturally 7
 DTSTART:20270227T003000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:2ae6b9fb712583b96efec8e4ea27d350aca7726f@corning-events
 SEQUENCE:1
 CATEGORIES:Music
@@ -2574,7 +2976,7 @@ BEGIN:VEVENT
 SUMMARY:Sunday Trivia @ Grist Iron Brewing
 DTSTART:20270228T180000Z
 DTEND:20270228T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:f7e133041bb651c60a3b04edb428a90be4388869@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Competitions,Games
@@ -2596,7 +2998,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Comedy Club
 DTSTART:20270302T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:7cfee6f81407afb13d1ba550496ce63e56fe66ee@corning-events
 SEQUENCE:2
 CATEGORIES:Comedy
@@ -2617,7 +3019,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270304T150000Z
 DTEND:20270304T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:cafaec8deadb74141399ae7f3ffb91a20a107c95@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2638,7 +3040,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lil Rockwell | Storytime in the Galleries
 DTSTART:20270304T150000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:ecbf60d7b91d09e2d121d5d8f7b1134f72f1e6b1@corning-events
 SEQUENCE:0
 DESCRIPTION:Free for caregivers and children | No Registration Required\n
@@ -2650,7 +3052,7 @@ BEGIN:VEVENT
 SUMMARY:Orchestra of the Southern Finger Lakes presents LEGENDS\, THEN & N
  OW
 DTSTART:20270307T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:68d133c2ea4c497d56b0ac7227940bb7d768205c@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -2673,7 +3075,7 @@ BEGIN:VEVENT
 SUMMARY:I’m Dead. Now What? End-of-Life Planning Q&A Session
 DTSTART:20270310T180000Z
 DTEND:20270310T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:b63074bf49f9f515592fd46e4ae6288f16dd6cb6@corning-events
 SEQUENCE:0
 DESCRIPTION:I’m Dead. Now What?\nEnd-of-Life Planning Q&A Session\nWedne
@@ -2695,7 +3097,7 @@ BEGIN:VEVENT
 SUMMARY:Hadestown
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270313
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:6a41c3ec248481c245b62a325e78dd8aea9617cb@corning-events
 SEQUENCE:5
 DESCRIPTION:HADESTOWN\nThursday – FridayMarch 11 – 12\, 20277:30pm\nAg
@@ -2715,7 +3117,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270311T150000Z
 DTEND:20270311T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:01016a6868d3597fd0229ab027a72f799b2dfd01@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2736,7 +3138,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Second Saturdays | Public Tour
 DTSTART:20270313T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:132eb7397d0e1009f17ef682d742b86036360cc1@corning-events
 SEQUENCE:0
 DESCRIPTION:Open to the public | Included with regular Museum admission\n
@@ -2749,7 +3151,7 @@ BEGIN:VEVENT
 SUMMARY:Sunday Trivia @ Grist Iron Brewing
 DTSTART:20270314T170000Z
 DTEND:20270314T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:3b4bf11a4766d711059815eb0d1dfb87ad6e663b@corning-events
 SEQUENCE:0
 CATEGORIES:Beer,Competitions,Games
@@ -2769,10 +3171,38 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78515437/20261122130000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:American RevolutionL Reading & Discussion Series
+DTSTART:20270316T220000Z
+DTEND:20270316T233000Z
+DTSTAMP:20261216T041729Z
+UID:a4b5516f348be396dd2207da5f805dc76b66132d@corning-events
+SEQUENCE:0
+CATEGORIES:History & Heritage,Literature
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 1 hr 30 min\nPublic\nJoin us for the third round of
+  Understanding the American Revolution with Dr. Gary Emerson! Participants
+  are asked to attend as many sessions as possible. Registration is require
+ d due to limited space.\nALL BOOKS ARE PROVIDED BY THE LIBRARY! Class mate
+ rials should be returned to the Watkins Glen Public Library at the end of 
+ the program.\nThe following events are on TUESDAYS from 6:00-7:30pm in the
+  library conference room.\nJANUARY 19 - The American Revolution: A Concise
+  History (Chapters 1 & 2)\nFEBRUARY 2 - The American Revolution: A Concise
+  History (Chapters 3-5)\nFEBRUARY 23 - Liberty's Daughters: The Revolution
+ ary Experience of American Women\, 1750-1800 (Preface\, Chapters 1-7)\nMAR
+ CH 16 - The Iroquois in the American Revolution (Entire book)\nAPRIL 6 - A
+  People's History of the American Revolution (Chapter 6\, pp. 309-379)\nMA
+ Y 4 - Taming Democracy: The People\, the Founders\, and the Troubled Endin
+ g of the American Revolution (Chapters 5-Conclusion)\nMAY 25 - The Shoemak
+ er and the Tea Party (Entire Book)\n\nSource: FLXcalendar - https://calend
+ ar.time.ly/o9b0uzpj/event/78540880/20270119180000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540880/20270119180000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270318T140000Z
 DTEND:20270318T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:e52a84414c47e43b2f430ea367152d9446d3905a@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2794,7 +3224,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270318T150000Z
 DTEND:20270318T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:441dec98bf97c94132be3e93a73d0ed4c9bd0786@corning-events
 SEQUENCE:1
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2816,7 +3246,7 @@ BEGIN:VEVENT
 SUMMARY:Ocean Blue
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:875e9722ffaceb7ede418014df7633a9ee161c80@corning-events
 SEQUENCE:0
 DESCRIPTION:Ocean Blue\nFridayMarch 19\, 202710:00am and 12:30pm\nRuntime:
@@ -2836,7 +3266,7 @@ BEGIN:VEVENT
 SUMMARY:Corning-Painted Post Civic Music presents Bria Skonberg
 DTSTART:20270320T233000Z
 DTEND:20270321T035959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:4ad6c4b4662e0742fa7dbbe69bb3886e53c3d564@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -2855,7 +3285,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270325T140000Z
 DTEND:20270325T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:96e7576ddea46355343644fbb598181f031e2bfd@corning-events
 SEQUENCE:0
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2877,7 +3307,7 @@ BEGIN:VEVENT
 SUMMARY:Corning Winter Farmers Market
 DTSTART:20270325T150000Z
 DTEND:20270325T190000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:c18d541f69c6ae8905c6c681bea5ed4ab6f8fd39@corning-events
 SEQUENCE:1
 CATEGORIES:Farmers Market,Food,Crafts,Community,Support
@@ -2900,7 +3330,7 @@ SUMMARY:Celebrate New Carder Glass + Art Nouveau Cases at the Corning Muse
  um of Glass
 DTSTART:20270325T213000Z
 DTEND:20270325T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:e5fd20a67ea96ccbc25d09d662d32fe7b5be3db0@corning-events
 SEQUENCE:0
 CATEGORIES:Glass,Art,History & Heritage,Connection
@@ -2919,7 +3349,7 @@ SUMMARY:Elmira Little Theatre presents THE CREATIVE RESPONSE TO THE POTENT
  IAL OF LIGHT
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270329
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:32ac5a73b049c3736a5c57610dc9061ffb02422e@corning-events
 SEQUENCE:0
 CATEGORIES:Performing Arts
@@ -2941,7 +3371,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Concert in the Gallery | The Wolff Sisters
 DTSTART:20270326T231500Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:26ce529c3f4b01493fcb1a83703ce4bd22861c75@corning-events
 SEQUENCE:0
 DESCRIPTION:Open to the public | Online registration closes March 26 at no
@@ -2953,7 +3383,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Collingsworth Family SONGS OF HOPE
 DTSTART:20270330T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:20bc990acad2b99367964e6d270c5f3a4de626dc@corning-events
 SEQUENCE:1
 CATEGORIES:Music
@@ -2974,7 +3404,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lil Rockwell: Storytime in the Galleries
 DTSTART:20270401T140000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:a74a497deb357cea70d1c52a5e1b1bcaf68f12b5@corning-events
 SEQUENCE:0
 DESCRIPTION:Free for Caregivers and Children | No Registration Required\n
@@ -2985,7 +3415,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:International Baccalaureate Visual Arts Student Opening Reception
 DTSTART:20270401T200000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:e72d202fa7bcd9fb33e8eff2f3e9c841a3e24da8@corning-events
 SEQUENCE:0
 DESCRIPTION:Source: The Rockwell Museum - https://rockwellmuseum.org/event
@@ -2998,7 +3428,7 @@ SUMMARY:Elmira Little Theatre presents THE CREATIVE RESPONSE TO THE POTENT
  IAL OF LIGHT
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:1aaa2235ca024e40fee365a9274ae46592281c27@corning-events
 SEQUENCE:0
 CATEGORIES:Performing Arts
@@ -3020,7 +3450,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Comedy Club
 DTSTART:20270406T000000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:28d1b2236391b84c910fbddec43ed348279e9d4f@corning-events
 SEQUENCE:2
 CATEGORIES:Comedy
@@ -3038,9 +3468,37 @@ STATUS:CONFIRMED
 URL:https://clemenscenter.org/event/comedy-club-23/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:American RevolutionL Reading & Discussion Series
+DTSTART:20270406T220000Z
+DTEND:20270406T233000Z
+DTSTAMP:20261216T041729Z
+UID:95fb322a6ff1da238b0679e9098445efdfb72dc2@corning-events
+SEQUENCE:0
+CATEGORIES:History & Heritage,Literature
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 1 hr 30 min\nPublic\nJoin us for the third round of
+  Understanding the American Revolution with Dr. Gary Emerson! Participants
+  are asked to attend as many sessions as possible. Registration is require
+ d due to limited space.\nALL BOOKS ARE PROVIDED BY THE LIBRARY! Class mate
+ rials should be returned to the Watkins Glen Public Library at the end of 
+ the program.\nThe following events are on TUESDAYS from 6:00-7:30pm in the
+  library conference room.\nJANUARY 19 - The American Revolution: A Concise
+  History (Chapters 1 & 2)\nFEBRUARY 2 - The American Revolution: A Concise
+  History (Chapters 3-5)\nFEBRUARY 23 - Liberty's Daughters: The Revolution
+ ary Experience of American Women\, 1750-1800 (Preface\, Chapters 1-7)\nMAR
+ CH 16 - The Iroquois in the American Revolution (Entire book)\nAPRIL 6 - A
+  People's History of the American Revolution (Chapter 6\, pp. 309-379)\nMA
+ Y 4 - Taming Democracy: The People\, the Founders\, and the Troubled Endin
+ g of the American Revolution (Chapters 5-Conclusion)\nMAY 25 - The Shoemak
+ er and the Tea Party (Entire Book)\n\nSource: FLXcalendar - https://calend
+ ar.time.ly/o9b0uzpj/event/78540880/20270119180000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540880/20270119180000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Second Saturdays | Public Tour
 DTSTART:20270410T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:9dd132fb6d76ae04dd6e769dd1eccb0edbe06cc8@corning-events
 SEQUENCE:0
 DESCRIPTION:Open to the public | Included with regular Museum admission\n
@@ -3054,7 +3512,7 @@ SUMMARY:Jazz at Lincoln Center presents World On A String - Swinging Songs
   of Broadway | Corning Painted Post Civic Music
 DTSTART:20270411T190000Z
 DTEND:20270412T035959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:2f4c9f9ca010dc61047e9fe4de8cb4eac8144b4c@corning-events
 SEQUENCE:0
 CATEGORIES:Music
@@ -3076,7 +3534,7 @@ BEGIN:VEVENT
 SUMMARY:Jersey Boys
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:37284c6cb35225d6248626931cd5d08c19e84d05@corning-events
 SEQUENCE:1
 DESCRIPTION:JERSEY BOYS\nTuesday – ThursdayApril 13 – 15\, 20277:30pm
@@ -3096,7 +3554,7 @@ BEGIN:VEVENT
 SUMMARY:Jersey Boys
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:86ed845d6e5fb37d0d0776c91804159b9c8a523d@corning-events
 SEQUENCE:7
 DESCRIPTION:JERSEY BOYS\nTuesday – ThursdayApril 13 – 15\, 20277:30pm
@@ -3115,7 +3573,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aliens Alive!
 DTSTART:20270417T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:f72efde0ca0ed7cc1bba72861f9f6b55bbbe7b55@corning-events
 SEQUENCE:1
 CATEGORIES:Family Fun
@@ -3136,7 +3594,7 @@ BEGIN:VEVENT
 SUMMARY:Doktor Kaboom: Under Pressure!
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:b9db6e77eea2e24aa5a6ee1c4859665caeacc20b@corning-events
 SEQUENCE:0
 DESCRIPTION:Doktor Kaboom: Under Pressure!\nMondayApril 19\, 202710:00am a
@@ -3156,7 +3614,7 @@ BEGIN:VEVENT
 SUMMARY:Movies in Mandeville After Dark: PULP FICTION
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:244d5496ff31ad0eb9ec34ebc06e0954ba065a8f@corning-events
 SEQUENCE:0
 DESCRIPTION:Movies in Mandeville After Dark: PULP FICTION\nin Mandeville H
@@ -3178,7 +3636,7 @@ SUMMARY:Movies in Mandeville: Disney's MULAN (1998) with Royal Warrior Tea
   Party
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:82a7128097a43369299b95f1ffc38da49a24c54a@corning-events
 SEQUENCE:10
 CATEGORIES:Family Fun
@@ -3201,7 +3659,7 @@ BEGIN:VEVENT
 SUMMARY:Elmira Little Theatre presents WAR OF THE WORLDS
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:31aea32c3b37a6e2fd9f6821d0398eafb27f0103@corning-events
 SEQUENCE:3
 CATEGORIES:Performing Arts
@@ -3224,7 +3682,7 @@ BEGIN:VEVENT
 SUMMARY:Clifford The Big Red Dog: The Musical
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:f7b1ebed09690b2419f8b5af3f6397216a5e5730@corning-events
 SEQUENCE:15
 DESCRIPTION:Clifford The Big Red Dog: The Musical\nFridayApril 30\, 202710
@@ -3245,7 +3703,7 @@ SUMMARY:Famed Astrophysicist Neil deGrasse Tyson - 2027 Walter R. Smith Vi
  siting Scholar Lecture at Corning Museum of Glass
 DTSTART:20270430T230000Z
 DTEND:20270501T035959Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:72b9467ed33d702b22265ef4ef4918946f8e07b6@corning-events
 SEQUENCE:0
 CATEGORIES:Science,Connection,BIPOC
@@ -3293,10 +3751,38 @@ STATUS:CONFIRMED
 URL:https://calendar.time.ly/o9b0uzpj/event/78507375/20270430190000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:American RevolutionL Reading & Discussion Series
+DTSTART:20270504T220000Z
+DTEND:20270504T233000Z
+DTSTAMP:20261216T041729Z
+UID:2f68dba911e970762a93d67079e021b8f39caefa@corning-events
+SEQUENCE:0
+CATEGORIES:History & Heritage,Literature
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 1 hr 30 min\nPublic\nJoin us for the third round of
+  Understanding the American Revolution with Dr. Gary Emerson! Participants
+  are asked to attend as many sessions as possible. Registration is require
+ d due to limited space.\nALL BOOKS ARE PROVIDED BY THE LIBRARY! Class mate
+ rials should be returned to the Watkins Glen Public Library at the end of 
+ the program.\nThe following events are on TUESDAYS from 6:00-7:30pm in the
+  library conference room.\nJANUARY 19 - The American Revolution: A Concise
+  History (Chapters 1 & 2)\nFEBRUARY 2 - The American Revolution: A Concise
+  History (Chapters 3-5)\nFEBRUARY 23 - Liberty's Daughters: The Revolution
+ ary Experience of American Women\, 1750-1800 (Preface\, Chapters 1-7)\nMAR
+ CH 16 - The Iroquois in the American Revolution (Entire book)\nAPRIL 6 - A
+  People's History of the American Revolution (Chapter 6\, pp. 309-379)\nMA
+ Y 4 - Taming Democracy: The People\, the Founders\, and the Troubled Endin
+ g of the American Revolution (Chapters 5-Conclusion)\nMAY 25 - The Shoemak
+ er and the Tea Party (Entire Book)\n\nSource: FLXcalendar - https://calend
+ ar.time.ly/o9b0uzpj/event/78540880/20270119180000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540880/20270119180000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:I’m Dead. Now What? End-of-Life Planning Q&A Session
 DTSTART:20270505T170000Z
 DTEND:20270505T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:575846fa5af1374a7a17411e03b4e5dcdd0e51e0@corning-events
 SEQUENCE:27
 DESCRIPTION:I’m Dead. Now What?\nEnd-of-Life Planning Q&A Session\nWedne
@@ -3317,7 +3803,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lil Rockwell | Stroller Walk
 DTSTART:20270506T140000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:260f2d6123b97cc731b3452d750dca87183ded5f@corning-events
 SEQUENCE:0
 DESCRIPTION:Free for Caregivers and Children | No Registration Required\n
@@ -3330,7 +3816,7 @@ SUMMARY:Exhibition Opening Celebration | Ablaze: 500 Years of Chinese Glas
  s
 DTSTART:20270507T230000Z
 DTEND:20270508T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:67e0ac38ba2cb35db80620d1f14f3c28f008c1de@corning-events
 SEQUENCE:0
 CATEGORIES:Glass,Art,History & Heritage,Connection,BIPOC
@@ -3347,7 +3833,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Second Saturdays | Public Tour
 DTSTART:20270508T180000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:ef02a300edc345841da71aa07db009d47aedeab6@corning-events
 SEQUENCE:0
 DESCRIPTION:Open to the public | Included with regular Museum admission\n
@@ -3359,7 +3845,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:World Ballet Company: The Sleeping Beauty with a Live Orchestra
 DTSTART:20270512T230000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:865e0d82fa22f27a8e5e7d3ddb60160e0d07e4a7@corning-events
 SEQUENCE:17
 DESCRIPTION:World Ballet Company:\nTHE SLEEPING BEAUTY\nwith a LIVE Orches
@@ -3380,7 +3866,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maggie's Wake
 DTSTART:20270514T233000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:7a8499ef5d7c3d25818392c71217631f8afcaa97@corning-events
 SEQUENCE:19
 CATEGORIES:Music
@@ -3400,7 +3886,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gallery Talk with Sarah Sense
 DTSTART:20270521T150000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:f056c807bfac92e24eca8d065420a500016c6fbd@corning-events
 SEQUENCE:0
 DESCRIPTION:Open to the public | Registration encouraged\n\nSource: The Ro
@@ -3412,7 +3898,7 @@ BEGIN:VEVENT
 SUMMARY:Rockwell Member Appreciation Event Featuring Sarah Sense: Reclamat
  ion
 DTSTART:20270521T213000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:3ed4b4f54ea98bdda7fec4371363a5bf083889b9@corning-events
 SEQUENCE:0
 DESCRIPTION:Source: The Rockwell Museum - https://rockwellmuseum.org/event
@@ -3421,10 +3907,38 @@ STATUS:CONFIRMED
 URL:https://rockwellmuseum.org/events/members26
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:American RevolutionL Reading & Discussion Series
+DTSTART:20270525T220000Z
+DTEND:20270525T233000Z
+DTSTAMP:20261216T041729Z
+UID:fa38fe9cda34c44119b3d6e5520b4321d5ebfea0@corning-events
+SEQUENCE:0
+CATEGORIES:History & Heritage,Literature
+DESCRIPTION:Event by Watkins Glen Public Library\n610 S Decatur St\nWatkin
+ s Glen\, NY\nDuration: 1 hr 30 min\nPublic\nJoin us for the third round of
+  Understanding the American Revolution with Dr. Gary Emerson! Participants
+  are asked to attend as many sessions as possible. Registration is require
+ d due to limited space.\nALL BOOKS ARE PROVIDED BY THE LIBRARY! Class mate
+ rials should be returned to the Watkins Glen Public Library at the end of 
+ the program.\nThe following events are on TUESDAYS from 6:00-7:30pm in the
+  library conference room.\nJANUARY 19 - The American Revolution: A Concise
+  History (Chapters 1 & 2)\nFEBRUARY 2 - The American Revolution: A Concise
+  History (Chapters 3-5)\nFEBRUARY 23 - Liberty's Daughters: The Revolution
+ ary Experience of American Women\, 1750-1800 (Preface\, Chapters 1-7)\nMAR
+ CH 16 - The Iroquois in the American Revolution (Entire book)\nAPRIL 6 - A
+  People's History of the American Revolution (Chapter 6\, pp. 309-379)\nMA
+ Y 4 - Taming Democracy: The People\, the Founders\, and the Troubled Endin
+ g of the American Revolution (Chapters 5-Conclusion)\nMAY 25 - The Shoemak
+ er and the Tea Party (Entire Book)\n\nSource: FLXcalendar - https://calend
+ ar.time.ly/o9b0uzpj/event/78540880/20270119180000
+STATUS:CONFIRMED
+URL:https://calendar.time.ly/o9b0uzpj/event/78540880/20270119180000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Wiz
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270624
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:79e4a8b648a8eb87ee00574e367e2b51aedcce66@corning-events
 SEQUENCE:35
 DESCRIPTION:THE WIZ\nTuesday – WednesdayJune 22 – 23\, 20277:30pm\nAge
@@ -3444,7 +3958,7 @@ BEGIN:VEVENT
 SUMMARY:AMP'D | Party in the Amphitheater
 DTSTART:20270709T230000Z
 DTEND:20270710T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:9b111c34b7cf6c0da29672db9568893c19f817cc@corning-events
 SEQUENCE:0
 CATEGORIES:Glass,Art,Connection
@@ -3462,7 +3976,7 @@ BEGIN:VEVENT
 SUMMARY:AMP'D | Party in the Amphitheater
 DTSTART:20271015T230000Z
 DTEND:20271016T010000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:96e9fb180d9fb692936f0c94ae55028a40ec7433@corning-events
 SEQUENCE:0
 CATEGORIES:Glass,Art,Connection
@@ -3479,7 +3993,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:November: Free Admission for Veterans and Active Military
 DTSTART:20271101T130000Z
-DTSTAMP:20261215T063319Z
+DTSTAMP:20261216T041729Z
 UID:866cdc1b01909d99e2169604f9121de7a1ad37eb@corning-events
 SEQUENCE:4
 DESCRIPTION:All veterans and active military receive free admission throug
@@ -3487,16 +4001,5 @@ DESCRIPTION:All veterans and active military receive free admission throug
  events/veterans26
 STATUS:CANCELLED
 URL:https://rockwellmuseum.org/events/veterans26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Founder’s Week: Free Admission
-DTSTART:20271108T140000Z
-DTSTAMP:20261215T063319Z
-UID:ef52d6ba5f2941110e92cd512d0279cbba7a4609@corning-events
-SEQUENCE:6
-DESCRIPTION:Enjoy free admission all week\, all ages!\n\nSource: The Rockw
- ell Museum - https://rockwellmuseum.org/events/founders-day-26
-STATUS:CANCELLED
-URL:https://rockwellmuseum.org/events/founders-day-26
 END:VEVENT
 END:VCALENDAR
